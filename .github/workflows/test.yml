@@ -26,7 +26,7 @@ jobs:
       # commit instead of the revision actually under test.
       - uses: actions/checkout@v6
         with:
-          ref: b821f922e98cb57c4d6be62eb1fb9d95b0b9a39c
+          ref: 5396d6331f96c6c2ef86c9f87072904a3bfb8eb2
           persist-credentials: false
           fetch-depth: 2
 
